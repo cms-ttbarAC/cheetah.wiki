@@ -58,9 +58,9 @@ executable | The executable you want to process.  There are only two options at 
 test     | `True`/`False`: If `True`, only one job will be submitted to batch, else all jobs will be submitted.
 submit   | `True`/`False`: If `True`, jobs will be submitted to batch, otherwise all batch scripts are prepared, but none are submitted.
 verbose  | Lots of print statements -- recommended to be `True` so you can catch crashes.
-config   | The cheetah configuration file you want to use with all proper options defined (see `config/cmaConfig.txt`)
+config   | The cheetah configuration file you want to use with all proper options defined (see `config/training.txt`)
 
 The configuration is processed using [utils.py](https://github.com/cms-ttbarAC/cheetah/blob/master/python/utils.py) which will just read the file and convert the `<arg> <value>` information in each line into a `key:value` dictionary.
 (Some values are then converted from `string` to `boolean`.)  
 Then arguments define different attributes of the `batch/batchSubmission.py` class `BatchSubmission`.
-In the `config` option, e.g., `config/cmaConfig.txt`, the `output path` and `input file` arguments are not necessary, they will be overwritten by the options presented in the batch configuration file.
+In the `config` option, e.g., `config/training.txt`, the `output path` and `input file` arguments are not necessary, they will be overwritten by the options presented in the batch configuration file.
